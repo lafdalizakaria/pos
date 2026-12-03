@@ -68,7 +68,7 @@ jobs:
           --collect:"XPlat Code Coverage" --results-directory ./TestResults/api
           --logger "trx;LogFileName=api.trx"
 
-      - uses: astral-sh/setup-uv@v6
+      - uses: astral-sh/setup-uv@v7
         with:
           python-version: "3.12"
 
@@ -103,7 +103,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - uses: astral-sh/setup-uv@v6
+      - uses: astral-sh/setup-uv@v7
         with:
           python-version: "3.12"
 
@@ -141,7 +141,7 @@ jobs:
           dotnet list Newrest.Pos.slnx package --vulnerable --include-transitive | tee vulnerable.txt
           if grep -qE "^\s+>\s" vulnerable.txt; then echo "::error::Vulnerable NuGet packages"; exit 1; fi
 
-      - uses: astral-sh/setup-uv@v6
+      - uses: astral-sh/setup-uv@v7
         with:
           python-version: "3.12"
 
