@@ -11,6 +11,7 @@
     <PackageReference Include="Microsoft.AspNetCore.OpenApi" />
     <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" />
     <PackageReference Include="Microsoft.Extensions.Diagnostics.HealthChecks.EntityFrameworkCore" />
+    <PackageReference Include="System.Security.Cryptography.ProtectedData" VersionOverride="11.0.1" />
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="../Newrest.Pos.Infrastructure/Newrest.Pos.Infrastructure.csproj" />

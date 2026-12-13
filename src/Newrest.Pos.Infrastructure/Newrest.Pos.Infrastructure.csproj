@@ -9,6 +9,7 @@
     <PackageReference Include="Microsoft.Extensions.Configuration.Binder" />
     <PackageReference Include="Microsoft.Extensions.Options.ConfigurationExtensions" />
     <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" />
+    <PackageReference Include="System.Security.Cryptography.ProtectedData" VersionOverride="11.0.1" />
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="../Newrest.Pos.Application/Newrest.Pos.Application.csproj" />
